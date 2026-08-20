@@ -14,7 +14,7 @@
   --green: #0eea6c;
 
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-  --font-serif: 'Instrument Serif', 'Times New Roman', serif;
+  --font-serif: 'Space Grotesk', 'Inter', sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
   --max-w: 1440px;
@@ -223,16 +223,6 @@ button {
   text-transform: uppercase;
 }
 
-.nav-availability {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 14px;
-  color: var(--dim);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
 .nav-hamburger {
   display: none;
   flex-direction: column;
@@ -316,10 +306,6 @@ button {
     display: none !important;
   }
 
-  .nav-availability {
-    display: none !important;
-  }
-
   .nav-hamburger {
     display: flex;
   }
@@ -329,11 +315,6 @@ button {
     display: flex !important;
     flex-direction: column !important;
     gap: 16px !important;
-  }
-
-  /* About beliefs: 1 column */
-  .beliefs-grid {
-    grid-template-columns: 1fr !important;
   }
 
   /* About story: 1 column */
@@ -348,14 +329,6 @@ button {
 
   /* Contact grid */
   .contact-cards {
-    grid-template-columns: 1fr !important;
-  }
-
-  /* Contact: What I'm looking for */
-  .contact-looking-for {
-    grid-template-columns: 1fr !important;
-  }
-  .contact-looking-for-inner {
     grid-template-columns: 1fr !important;
   }
 

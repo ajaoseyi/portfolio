@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { Link } from 'react-router';
-import { portfolio } from '~/data/portfolio';
 
 const NAV_ITEMS = [
   { id: 'work', label: 'Work' },
@@ -84,21 +83,6 @@ export function Nav() {
             ))}
           </nav>
 
-          {/* Availability pill */}
-          <div className="nav-availability">
-            <span
-              className="pulse-dot"
-              style={{
-                display: 'inline-block',
-                width: 7,
-                height: 7,
-                borderRadius: '50%',
-                background: 'var(--ink)',
-              }}
-            />
-            {portfolio.available}
-          </div>
-
           {/* Hamburger */}
           <button
             className="nav-hamburger"
@@ -141,18 +125,6 @@ export function Nav() {
             {label}
           </button>
         ))}
-        <div
-          style={{
-            marginTop: 'auto',
-            paddingTop: 32,
-            fontSize: 14,
-            color: 'var(--dim)',
-            letterSpacing: '0.06em',
-            textTransform: 'uppercase',
-          }}
-        >
-          {portfolio.available}
-        </div>
       </div>
     </>
   );

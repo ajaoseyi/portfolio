@@ -47,14 +47,9 @@ export function Hero() {
             gridColumn: 'span 8',
             borderTop: '1px solid var(--ink)',
             paddingTop: 14,
-            display: 'flex',
-            justifyContent: 'space-between',
-            flexWrap: 'wrap',
-            gap: 8,
           }}
         >
           <span className="kicker">{portfolio.role}</span>
-          <span className="kicker">{portfolio.location} · UTC+1</span>
         </Reveal>
       </div>
 
@@ -64,14 +59,14 @@ export function Hero() {
         className="serif-h"
         style={{
           gridColumn: 'span 12',
-          fontSize: 'clamp(58px, 11vw, 170px)',
+          fontSize: 'clamp(44px, 8vw, 128px)',
           lineHeight: 0.92,
           marginTop: 32,
         }}
       >
-        I build <em>quietly</em>
+        I build <em>functional,</em>
         <br />
-        fast interfaces.
+        clean interfaces.
       </Reveal>
 
       {/* ── Bottom three-panel row ── */}

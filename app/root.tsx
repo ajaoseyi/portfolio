@@ -21,7 +21,7 @@ export const links: LinksFunction = () => [
   },
   {
     rel: 'stylesheet',
-    href: 'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap',
+    href: 'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap',
   },
   { rel: 'stylesheet', href: appStyles },
 ];
@@ -71,7 +71,7 @@ export function ErrorBoundary({ error }: { error: unknown }) {
         padding: 40,
       }}
     >
-      <h1 style={{ fontFamily: '"Instrument Serif", serif', fontSize: 122, lineHeight: 1, margin: 0 }}>
+      <h1 style={{ fontFamily: '"Space Grotesk", sans-serif', fontSize: 122, lineHeight: 1, margin: 0 }}>
         {message}
       </h1>
       <p style={{ marginTop: 16, fontSize: 18, color: '#5a5a58' }}>{details}</p>

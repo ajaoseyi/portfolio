@@ -43,6 +43,7 @@ export interface Post {
   d: string;
   t: string;
   read: string;
+  url: string;
 }
 
 export const portfolio = {
@@ -270,8 +271,8 @@ export const portfolio = {
   ] satisfies ExperienceItem[],
 
   writing: [
-    { d: 'Mar 2026', t: 'On the cost of premature abstraction in React', read: '6 min' },
-    { d: 'Jan 2026', t: 'Building a 99.8% reliable payment flow', read: '11 min' },
-    { d: 'Nov 2025', t: 'Why TypeScript saved my Socket.IO architecture', read: '8 min' },
+    { d: 'Mar 2026', t: 'On the cost of premature abstraction in React', read: '6 min', url: 'https://medium.com/@samad_dev' },
+    { d: 'Jan 2026', t: 'Building a 99.8% reliable payment flow', read: '11 min', url: 'https://medium.com/@samad_dev' },
+    { d: 'Nov 2025', t: 'Why TypeScript saved my Socket.IO architecture', read: '8 min', url: 'https://medium.com/@samad_dev' },
   ] satisfies Post[],
 };

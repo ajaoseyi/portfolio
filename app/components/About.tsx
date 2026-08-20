@@ -1,21 +1,6 @@
 import { portfolio } from '~/data/portfolio';
 import { Reveal } from '~/components/Reveal';
 
-const BELIEFS = [
-  {
-    title: 'Performance is empathy',
-    body: "Slow apps tax the people with the slowest devices. I'd rather ship 30 KB than 300.",
-  },
-  {
-    title: 'Types are documentation',
-    body: "TypeScript isn't a tax — it's the cheapest spec you'll ever write.",
-  },
-  {
-    title: 'Boring tech wins',
-    body: 'I reach for React, Postgres, and good defaults before anything novel.',
-  },
-];
-
 export function About() {
   return (
     <section
@@ -169,29 +154,6 @@ export function About() {
                   </span>
                 ))}
               </div>
-            </Reveal>
-
-            {/* Beliefs */}
-            <Reveal
-              delay={3}
-              className="beliefs-grid"
-              style={{
-                marginTop: 48,
-                display: 'grid',
-                gridTemplateColumns: 'repeat(3, 1fr)',
-                gap: 24,
-              }}
-            >
-              {BELIEFS.map(({ title, body }, i) => (
-                <div key={i} style={{ borderTop: '1px solid #2a2a2a', paddingTop: 14 }}>
-                  <div className="serif-h" style={{ fontSize: 24, color: '#fafaf8', lineHeight: 1.3 }}>
-                    {title}
-                  </div>
-                  <p style={{ marginTop: 8, fontSize: 15, lineHeight: 1.55, color: 'var(--dark-dim)' }}>
-                    {body}
-                  </p>
-                </div>
-              ))}
             </Reveal>
           </div>
         </div>

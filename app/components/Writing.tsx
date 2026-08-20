@@ -1,4 +1,4 @@
-import { portfolio } from '~/data/portfolio';
+import type { Post } from '~/data/portfolio';
 import { Reveal } from '~/components/Reveal';
 
 function Arrow({ size = 14 }: { size?: number }) {
@@ -9,7 +9,7 @@ function Arrow({ size = 14 }: { size?: number }) {
   );
 }
 
-export function Writing() {
+export function Writing({ posts }: { posts: Post[] }) {
   return (
     <section
       id="writing"
@@ -47,10 +47,12 @@ export function Writing() {
 
       {/* Post list */}
       <div>
-        {portfolio.writing.map((w, i) => (
+        {posts.map((w, i) => (
           <Reveal key={i} delay={(i % 3) as 0 | 1 | 2}>
             <a
-              href="#"
+              href={w.url}
+              target="_blank"
+              rel="noopener noreferrer"
               className="writing-row"
               style={{
                 display: 'grid',

@@ -9,17 +9,6 @@ const SOCIAL_LINKS = [
   { label: 'Dev.to', handle: '@ajaoseyi', href: portfolio.socials.devto },
 ];
 
-const LOOKING_FOR = [
-  {
-    title: 'Senior or staff role',
-    body: 'Product-led teams shipping React or React Native at real scale.',
-  },
-  {
-    title: 'Consulting · 4-week min.',
-    body: 'Performance audits, design-system bring-up, hiring loops.',
-  },
-];
-
 export function Contact() {
   const [copied, setCopied] = useState(false);
 
@@ -83,8 +72,7 @@ export function Contact() {
         </div>
 
         {/* Big headline */}
-        <Reveal
-          as="h2"
+        <h2
           className="serif-h"
           style={{
             fontSize: 'clamp(66px, 13vw, 222px)',
@@ -92,17 +80,20 @@ export function Contact() {
             marginTop: 40,
           }}
         >
-          Let's
-          <br />
-          <em style={{ color: 'var(--dark-dim)' }}>build</em> something.
-        </Reveal>
+          <Reveal as="span" style={{ display: 'block' }}>
+            Let's
+          </Reveal>
+          <Reveal as="span" delay={1} style={{ display: 'block' }}>
+            <em style={{ color: 'var(--dark-dim)' }}>build</em>
+          </Reveal>
+        </h2>
 
         {/* Contact cards */}
         <div
           className="contact-cards"
           style={{
             display: 'grid',
-            gridTemplateColumns: '5fr 4fr 3fr',
+            gridTemplateColumns: '5fr 3fr',
             gap: 24,
             marginTop: 64,
           }}
@@ -146,38 +137,9 @@ export function Contact() {
             </button>
           </Reveal>
 
-          {/* Calendar */}
-          <Reveal
-            delay={1}
-            style={{ borderTop: '1px solid rgba(250,250,248,0.15)', paddingTop: 18 }}
-          >
-            <div className="kicker" style={{ color: 'var(--dark-dim)' }}>30-min intro call</div>
-            <div
-              className="serif-h"
-              style={{ fontSize: 30, marginTop: 8, color: '#fafaf8', lineHeight: 1.2 }}
-            >
-              Tell me about the work — I'll come prepared.
-            </div>
-            <a
-              href="mailto:ajaoabdulsamad2000@gmail.com?subject=Let's talk"
-              style={{
-                display: 'inline-block',
-                marginTop: 20,
-                padding: '14px 22px',
-                background: '#fafaf8',
-                color: '#0a0a0a',
-                fontSize: 13,
-                letterSpacing: '0.12em',
-                textTransform: 'uppercase',
-              }}
-            >
-              Book a slot →
-            </a>
-          </Reveal>
-
           {/* Socials */}
           <Reveal
-            delay={2}
+            delay={1}
             style={{ borderTop: '1px solid rgba(250,250,248,0.15)', paddingTop: 18 }}
           >
             <div className="kicker" style={{ color: 'var(--dark-dim)', marginBottom: 12 }}>
@@ -224,39 +186,6 @@ export function Contact() {
           </Reveal>
         </div>
 
-        {/* What I'm looking for */}
-        <Reveal
-          style={{
-            marginTop: 64,
-            paddingTop: 18,
-            borderTop: '1px dashed #2a2a2a',
-          }}
-        >
-          <div
-            className="contact-looking-for"
-            style={{
-              display: 'grid',
-              gridTemplateColumns: '1fr 2fr',
-              gap: 24,
-              alignItems: 'start',
-            }}
-          >
-            <div className="kicker" style={{ color: 'var(--dark-dim)' }}>
-              What I'm looking for
-            </div>
-            <div className="contact-looking-for-inner" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24 }}>
-              {LOOKING_FOR.map(({ title, body }, i) => (
-                <div key={i}>
-                  <div className="serif-h" style={{ fontSize: 26, color: '#fafaf8' }}>{title}</div>
-                  <p style={{ marginTop: 6, fontSize: 15, color: 'var(--dark-dim)', lineHeight: 1.55 }}>
-                    {body}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </Reveal>
-
         {/* Footer */}
         <div
           style={{
@@ -273,9 +202,6 @@ export function Contact() {
         >
           <span style={{ color: 'var(--dark-dim)' }}>
             © Abdulsamad Ajao MMXXVI · All rights reserved
-          </span>
-          <span style={{ color: 'var(--dark-dim)' }}>
-            Crafted with care · Set in Inter & Instrument Serif
           </span>
           <button
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}

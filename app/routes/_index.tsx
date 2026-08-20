@@ -9,6 +9,13 @@ import { About } from '~/components/About';
 import { Experience } from '~/components/Experience';
 import { Writing } from '~/components/Writing';
 import { Contact } from '~/components/Contact';
+import { portfolio } from '~/data/portfolio';
+import { getMediumPosts } from '~/lib/medium.server';
+
+export async function loader() {
+  const posts = await getMediumPosts();
+  return { posts: posts ?? portfolio.writing };
+}
 
 export const meta: MetaFunction = () => [
   { title: 'Abdulsamad Portfolio' },
@@ -32,7 +39,7 @@ export const meta: MetaFunction = () => [
   { name: 'twitter:image', content: '/images/profile.png' },
 ];
 
-export default function Index() {
+export default function Index({ loaderData }: { loaderData: Awaited<ReturnType<typeof loader>> }) {
   return (
     <>
       <CustomCursor />
@@ -44,7 +51,7 @@ export default function Index() {
         <Work />
         <About />
         <Experience />
-        <Writing />
+        <Writing posts={loaderData.posts} />
         <Contact />
       </main>
     </>
